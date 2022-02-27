@@ -36,4 +36,4 @@ on your terminal, then congratulations!
 
 2. Click in Test conection.
 
-   
+For more information see the [next](https://medium.com/@rshrc/mysql-on-manjaro-973e4bfc4f05) page.   
